@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Game Project</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>JS Dice Game</h1>
+        <h2>Created by: Pierre</h2>
+    </header>
+
+    <main class="game-board">
+        
+        <section id="player-section" class="player-container">
+            <h3>Player</h3>
+            <div class="dice-container">
+                <img id="p-die-1" src="images/dice-1.png" alt="Player Die 1">
+                <img id="p-die-2" src="images/dice-1.png" alt="Player Die 2">
+            </div>
+            <p>Round Score: <span id="p-round-score">0</span></p>
+            <p>Total Score: <span id="p-total-score">0</span></p>
+        </section>
+
+        <section id="computer-section" class="player-container">
+            <h3>Computer</h3>
+            <div class="dice-container">
+                <img id="c-die-1" src="./images/dice-1.png" alt="Computer Die 1">
+                <img id="c-die-2" src="./images/dice-1.png" alt="Computer Die 2">
+            </div>
+            <p>Round Score: <span id="c-round-score">0</span></p>
+            <p>Total Score: <span id="c-total-score">0</span></p>
+        </section>
+
+    </main>
+
+    <section class="controls">
+        <h3 id="game-status">Rolls Left: 3</h3>
+        <button id="btn-roll">Roll Dice</button>
+        <button id="btn-reset" disabled>New Game</button>
+    </section>
+
+</body>
+</html>

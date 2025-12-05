@@ -1,0 +1,64 @@
+/* Requirement: SASS Variables  */
+/* Requirement: SASS Mixin  */
+body {
+  font-family: "Helvetica", sans-serif;
+  background-color: #ecf0f1;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.game-board {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.dice-container img {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  /* Requirement: JS Animation will toggle a class here [cite: 24] */
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Class used for JS animation fade effect */
+.fade-animation {
+  opacity: 0;
+}
+
+#btn-roll {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.2s;
+}
+#btn-roll:hover {
+  transform: scale(1.05); /* subtle animation */
+}
+#btn-roll:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+#btn-reset {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.2s;
+}
+#btn-reset:hover {
+  transform: scale(1.05); /* subtle animation */
+}
+#btn-reset:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}/*# sourceMappingURL=style.css.map */
